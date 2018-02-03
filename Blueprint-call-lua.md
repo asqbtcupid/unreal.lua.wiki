@@ -12,14 +12,15 @@ This Node will create a lua table to represent the Blueprint object.
 
 There are lots of LuaCall_X_Y Node
 
-X mean how many parameter you want to pass to Lua while Y is how many return value you want from lua.
+ * X mean how many parameter you want to pass to Lua while Y is how many return value you want from lua.
 
-If you don't link ins input,then will call global lua function.
+ * If you don't link ins input,then will call global lua function.otherwise call the lua class function.
 
-otherwise call the lua class function.
+ * basic type(int,float,bool,name,text,string....) are passed by value
 
-can't pass container Paramter(map,array,set),but you can put them into a struct then pass the struct.
+ * struct type is passed by referenced.
 
-basic type(int,float,bool,name,text,string....) are passed by value
+ * can't pass container Paramter(map,array,set),but you can put them into a struct then pass the struct.
 
-struct type is passed by referenced.
+ 
+
