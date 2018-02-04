@@ -1,5 +1,7 @@
 luaconfig.ini is used to control lua glue generation.
 
+### After you modify luaconfig.ini.you have to make tiny change to any uclass's header file to let UnrealHeaderTool run on next compilation.
+
 ## 1. GeneratedCodeDir
 
 It's the dir where generated code resist.
