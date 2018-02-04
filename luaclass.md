@@ -14,15 +14,15 @@ Object is The most basic class.You can inherit another class:
 
 It will call parentclass's _**Ctor**_ function firstly.Then call childclass's _**Ctor**_ function.
 
-... paramter will pass to Ctor
+... paramter will be passed to Ctor
 
 ## 3. Release Ins
 
 `Ins:Release(...)`
 
-It will call childclass's _**Destroy**_ function firstly.Then is parentclass's _**Destroy**_ function.
+It will call childclass's _**Destroy**_ function firstly.Then call parentclass's _**Destroy**_ function.
 
-... paramter will pass to Destroy
+... paramter will be passed to Destroy
 
 ## 4. Ins Call function
 
