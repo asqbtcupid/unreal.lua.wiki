@@ -10,7 +10,7 @@ The dir sit in **_Plugins/LuaPlugin/Source/LuaPluginRuntime_** and _**Plugins/Lu
 
 ## 2. SupportedModules
 
-specific which module you want access in lua.
+specific which module you want to access in lua.
 
 you have to add the module to LuaPluginRuntime.build.cs 's PublicDependencyModuleNames or PrivateDependencyModuleNames.
 
@@ -34,14 +34,14 @@ Mark the gamemodule to circularmodules will eliminate the circular dependent.
 
 ## 5. SupportedStruct
 
-There are some struct isn't USTRUCT in UE4, such as FVector which mark with noexport macro, just cheat UHT to generate 
+There are some struct, They aren't USTRUCT in UE4, such as FVector which mark with noexport macro, just cheat UHT to generate 
 refelction code for them.
 
 LuaPlugin won't generated glue for such struct by default.
 
 ## 6. NoSupportedStruct
 
-Some struct glue code will cause compile or link error.
+Some struct glue code will cause compile or link error.So don't support them.
 
 ## 7. PrivatePropertyStruct
 
