@@ -55,7 +55,7 @@ Will search luafunction firstly then cppfunction.
 
 # Create Lua ins for c++ ins
 
-### Use the **LuaCtor** macro in c++.
+### Use the **LuaCtor** macro in c++.[https://github.com/asqbtcupid/unreal.lua/wiki/c%EF%BC%8B%EF%BC%8B-call-lua](c++ call lua)
 
 ### Use the **LuaCtor** Node in Blueprint.
 
