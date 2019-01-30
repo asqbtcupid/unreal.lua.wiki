@@ -1,3 +1,4 @@
+###Lua can access blueprint class or function.For those aren't blueprint, you can write some simple code to do help.
 ~~~cpp
 struct ExampleStruct
 {
@@ -51,10 +52,10 @@ struct ExampleDefault
     ExampleDefault(int = 1);
     void Func(float=2.0);
 };
-// function with default argument
+// function with default arguments
 LUA_GLUE_BEGIN(ExampleDefault)
-LUA_GLUE_CTOR((int), 1)  
-LUA_GLUE_FUNCTION(Func, 2.0)
+LUA_GLUE_CTOR((int), 1)  //construct function
+LUA_GLUE_FUNCTION(Func, 2.0) //member function
 LUA_GLUE_END()
 ~~~
 
@@ -62,12 +63,15 @@ LUA_GLUE_END()
 // class with parent
 struct Parent{}; //parent
 struct Child{};
-// 配置代码
+
 LUA_GLUE_BEGIN(Parent) //first binding parent
 LUA_GLUE_END()
 
 LUA_GLUE_BEGIN(Child) //then binding child
-LUA_GLUE_END(Parent) //add parent name to this macro
+LUA_GLUE_END(Parent) //add parent name to the macro
 ~~~
 
-more examples please take a look at TestCaseActor.h
+## more examples 
+1. please take a look to TestCaseActor.h
+2. and take a look to the LuaManuallyGlue plugin
+3. if you want to write slate by lua, you can have a look to editormain.lua and the plugin LuaEditorPlugins
