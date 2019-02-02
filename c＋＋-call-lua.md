@@ -24,7 +24,7 @@ There are **5** macro for c++ to interact with lua.
    * Basic type(int,float,bool,double...) paramter is passed by value copy,
      means change their's value in lua won't change the value in c++.
    * Enum are changed to int.
-   * Struct is passed by reference, means if you change the value of their member will actually change the original.
+   * Struct is passed by reference, means if you change the value of their member will actually change the original.You have to include the binding code's c++ header file if the struct type is not blueprint type.
 
      If the struct ins is defined in c++ stack, Don't keep it in lua for later use. You can call Copy to create the same one in heap memory
 
