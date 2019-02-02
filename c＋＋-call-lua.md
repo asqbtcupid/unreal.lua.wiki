@@ -35,9 +35,9 @@ There are **5** macro for c++ to interact with lua.
    * For pointer, only supported UObject Pointer,lua will figure out the pointer's actually class.
 
 ![](https://github.com/asqbtcupid/asqbtcupid.github.com/blob/master/_image/unreallua/luacall3.png?raw=true)
-   * If Paramter's type is container,Such as TArray, TMap or TSet.They will be changed to lua table.
+   * If Paramter's type is container,Such as TArray, TMap or TSet.If you haven't bind such type to lua,They will be changed to lua table.otherwise will pass the ref to lua.You have to include the binding code 's c++ header file.
 
-     change the table in lua won't change the container in c++.But if you change the inner's value, The rule is same as before.
+     change the table in lua won't change the container in c++, while change the ref will.But if you change the inner's value, The rule is same as before.
 ### 3. LuaCallr(ReturnType, "luafunctionname", UObjectPointer, paramter1, parameter2, ...)
  
 Same as LuaCall.But have return value. Return value is passed by value copy.
