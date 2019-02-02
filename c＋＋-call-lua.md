@@ -30,7 +30,6 @@ There are **5** macro for c++ to interact with lua.
 
 ![](https://github.com/asqbtcupid/asqbtcupid.github.com/blob/master/_image/unreallua/luacall1.png?raw=true)
 
-![](https://github.com/asqbtcupid/asqbtcupid.github.com/blob/master/_image/unreallua/luacall2.png?raw=true)
    * FString,FText,FName will change to lua string, passed by value copy.
    * For pointer, only supported UObject Pointer,lua will figure out the pointer's actually class.
 
