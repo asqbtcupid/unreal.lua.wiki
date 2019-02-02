@@ -26,8 +26,6 @@ There are **5** macro for c++ to interact with lua.
    * Enum are changed to int.
    * Struct is passed by reference, means if you change the value of their member will actually change the original.
 
-     and you have to #include "structname.lua.h".
-
      If the struct ins is defined in c++ stack, Don't keep it in lua for later use. You can call Copy to create the same one in heap memory
 
 ![](https://github.com/asqbtcupid/asqbtcupid.github.com/blob/master/_image/unreallua/luacall1.png?raw=true)
